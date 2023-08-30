@@ -59,6 +59,8 @@ What ended up being the best was creating a `_for_statement_body` which contains
     ),   
 ```
 
+Note, some refactoring can *increase* state count, you will get a feel for it by just trying to extract different parts out
+
 Let's regenerate and check state count. On 0.20.5, we're at 2243 for STATE_COUNT and 666 for LARGE_STATE_COUNT.
 
 This can be checked with `cat src/parser.c | rg "#define.*STATE"` (rg is ripgrep, grep works too)

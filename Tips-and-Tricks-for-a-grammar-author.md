@@ -8,7 +8,7 @@ There are many ways you can do this, but here's common tricks I utilize:
 `tree-sitter generate --report-states-for-rule -`
 This shows you all the rules and their possible # of states, the biggest ones *can* be but are not always an indicator of a poorly written rule.
 
-To really see this in action, let's check out how I utilized this in tree-sitter-c. Check out v0.20.5, and run `tree-sitter generate --report-states-for-rule`. You should get this:
+To really see this in action, let's check out how I utilized this in tree-sitter-c. Check out v0.20.5, and run `tree-sitter generate --report-states-for-rule -`. You should get this:
 
 ```
 ts g --report-states-for-rule -                                                                                                                                                                                          for_statement                               	318

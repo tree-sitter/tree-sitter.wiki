@@ -108,3 +108,16 @@ $ cat src/parser.c | rg "#define.*STATE"
 ```
 
 Well, isn't that amazing? We're down 400 in state count, almost a 20% reduction, from just two simple refactors
+
+Let's revisit `tree-sitter generate --report-states-for-rule -` now:
+
+```
+$ ts g --report-states-for-rule -
+binary_expression                               165
+conditional_expression                          137
+update_expression                               130
+field_expression                                127
+...etc
+```
+
+Not only are for_statement and type_definition not the 2 largest states, but they're #7 and #10 respectively, which seems a lot better. In addition, states for everything else went down as a consequence! Binary expression being #1 makes sense, there's 18 operators to combine with two expressions. These are not large states by any means compared to what we had before.

@@ -21,7 +21,7 @@ update_expression                           	180
 
 So, to me binary expression does *not* stand out, because of all the combinations between operators creating states. Theses states are simple and shouldn't be thought of. What IS more concerning, is for_statement and type_definition. Here's what it looks like in 0.20.5:
 
-```
+```js
     for_statement: $ => seq(
       'for',
       '(',
@@ -40,7 +40,7 @@ This is relatively large, and can be refactored out. Refactoring is tricky and r
 
 What ended up being the best was creating a `_for_statement_body` which contains the bits inside a for statements parenthesis - the initializer, condition, and update:
 
-```
+```js
     for_statement: $ => seq(
       'for',
       '(',
@@ -69,7 +69,7 @@ After that *simple* refactor, we're down to 2048/610. Incredible, right? This ca
 
 Let's look at type_definition now, in 0.20.5 it looks like this:
 
-```
+```js
     type_definition: $ => seq(
       optional('__extension__'),
       'typedef',
@@ -86,7 +86,7 @@ There's way too many repeats and optionals in *one* rule, this definitely needs 
 
 So, let's move the section that sorta is the "type" and the section that is the declarators to their own nodes:
 
-```
+```js
     type_definition: $ => seq(
       optional('__extension__'),
       'typedef',

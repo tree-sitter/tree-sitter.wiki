@@ -82,7 +82,7 @@ Let's look at type_definition now, in 0.20.5 it looks like this:
     ),
 ```
 
-There's way too many repeats and optionals in *one* rule, this definitely needs to be refactored. We don't want nodes refactored visible though, a user should just see a type_definition followed by all these items. Utilizing hidden rules (rules prepended with _) is key here.
+There's way too many repeats and optionals in *one* rule, this definitely needs to be refactored. We don't want nodes refactored visible though, a user should just see a type_definition which contains all these items. Utilizing hidden rules (rules prepended with _) is key here.
 
 So, let's move the section that sorta is the "type" and the section that is the declarators to their own nodes:
 

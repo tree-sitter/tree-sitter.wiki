@@ -154,6 +154,8 @@ Consider the following scenario:
 
 A test operator is not valid unless it follows zero-or-more-tokens of whitespace + a backslash, then a newline or a dollar sign. This is complex, so let's think about how to tokenize the test operator, how to peek ahead so many tokens, how to correctly construct the scenario I described, and how to return symbols correctly. The biggest challenge will be to get how things *should* parse from your head into code. I would try and write down or comment different scenarios meant to happen associated with the blocks that are relevant. 
 
+We will consider a test operator to be "-a" to keep the code brief, but it applies for any n-token operator
+
 Scenario I described:
 
 ```c

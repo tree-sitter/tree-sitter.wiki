@@ -1,11 +1,11 @@
 This page will just be a dump of my thoughts and helpful pointers I have for anyone trying to get into that intermediate/advanced level of writing a grammar. I will update this as time goes on, but hopefully once we migrate our docs to a better tool I can integrate a cookbook/tutorial that has a bunch of levels that incorporate these ideas.
 
 
-Reducing state count:
+## Reducing state count:
 
 There are many ways you can do this, but here's common tricks I utilize:
 
-`tree-sitter generate --report-states-for-rule -`
+1. `tree-sitter generate --report-states-for-rule -`
 This shows you all the rules and their possible # of states, the biggest ones *can* be but are not always an indicator of a poorly written rule.
 
 To really see this in action, let's check out how I utilized this in tree-sitter-c. Check out v0.20.5, and run `tree-sitter generate --report-states-for-rule -`. You should get this:
@@ -121,3 +121,83 @@ field_expression                                127
 ```
 
 Not only are for_statement and type_definition not the 2 largest states, but they're #7 and #10 respectively, which seems a lot better. In addition, states for everything else went down as a consequence! Binary expression being #1 makes sense, there's 18 operators to combine with two expressions. These are not large states by any means compared to what we had before.
+
+
+External Scanner Building & Debugging
+
+1. If you are stuck about what/where gets advanced during what phase/state, this macro hack is worthy of using. 
+
+```c
+static inline void advance(TSLexer *lexer) { lexer->advance(lexer, false); }
+
+static inline void skip(TSLexer *lexer) { lexer->advance(lexer, true); }
+
+#define advance(lexer) {\
+	printf("advance %c, L%d\n", lexer->lookahead, __LINE__);\
+	advance(lexer);\
+}
+
+#define skip(lexer) {\
+	printf("skip %c, L%d\n", lexer->lookahead, __LINE__);\
+	skip(lexer);\
+}
+```
+
+Everytime skip or advance is called, you will get a debug print of what the lookahead is, and what *line* in the source code this occurred on. To me, that makes all the difference when a scanner can get complicated with multiple states.
+
+2. When/how to use mark_end
+
+`lexer->mark_end` can be a bit tricky for beginners trying to peek ahead several tokens. Let's make it easier
+
+Consider the following scenario:
+
+A test operator is not valid unless it follows zero-or-more-tokens of whitespace + a backslash, then a newline or a dollar sign. This is complex, so let's think about how to tokenize the test operator, how to peek ahead so many tokens, how to correctly construct the scenario I described, and how to return symbols correctly. The biggest challenge will be to get how things *should* parse from your head into code. I would try and write down or comment different scenarios meant to happen associated with the blocks that are relevant. 
+
+Scenario I described:
+
+```
+enum TokenType {
+    TEST_OPERATOR
+}
+
+// boilerplate...
+
+bool tree_sitter_lang_external_scanner_scan(void* payload, TSLexer *lexer, const bool *valid_symbols) {
+  // first, actually check if a TEST_OPERATOR is valid, and if it is, advance it. for our case, we will consider -a to be a test operator
+    if (valid_symbols[TEST_OPERATOR]) {
+    if (lexer->lookahead == '-') {
+      advance(lexer, false);
+    } else {
+      return false;
+    }
+
+    if (lexer->lookahead == 'a') {
+      lexer->advance(lexer, false);
+    } else {
+      return false;
+    }
+
+    // now we do *not* want to consume any more characters and consider them a part of our token.
+    lexer->mark_end(lexer);
+
+    // skip is not to be used after marking the end of a token, only before the token itself, so "advance" whitespace
+    while (iswspace(lexer->lookahead)) {
+      advance(lexer);
+    }
+
+    if (lexer->lookahead == '\\') {
+      advance(lexer);
+    } else {
+      return false;
+    }
+
+    if (lexer->lookahead == '\n' || lexer->lookahead == '$') {
+      return true;
+    }
+  }
+
+  return false;
+}
+```
+
+This exactly parses the scenario described above

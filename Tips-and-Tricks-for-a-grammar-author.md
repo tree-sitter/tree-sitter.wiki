@@ -155,7 +155,7 @@ A test operator is not valid unless it follows zero-or-more-tokens of whitespace
 
 Scenario I described:
 
-```
+```c
 enum TokenType {
     TEST_OPERATOR
 }

@@ -185,11 +185,11 @@ bool tree_sitter_lang_external_scanner_scan(void* payload, TSLexer *lexer, const
 
     // skip is not to be used after marking the end of a token, only before the token itself, so "advance" whitespace
     while (iswspace(lexer->lookahead)) {
-      advance(lexer);
+      lexer->advance(lexer, false);
     }
 
     if (lexer->lookahead == '\\') {
-      advance(lexer);
+      lexer->advance(lexer, false);
     } else {
       return false;
     }

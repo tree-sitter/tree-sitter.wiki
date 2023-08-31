@@ -12,7 +12,7 @@ To really see this in action, let's check out how I utilized this in tree-sitter
 
 ```
 ts g --report-states-for-rule -
-                                                                                                                                                                                          for_statement                               	318
+for_statement                               	318
 type_definition                             	295
 binary_expression                           	215
 conditional_expression                      	187

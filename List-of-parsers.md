@@ -1,4 +1,4 @@
-This list contains all known tree-sitter parsers with publicly available repos. If a parser is missing, let us know on [Matrix](https://matrix.to/#/#nvim-treesitter:matrix.org).
+This list contains all known tree-sitter parsers with publicly available repos. If a parser is missing, let us know on [Discord](https://discord.gg/w7nTvsVJhm) or [Matrix](https://matrix.to/#/#tree-sitter-chat:matrix.org).
 
 - [abnf](https://github.com/jmitchell/tree-sitter-abnf)
 - [ada](https://github.com/TamaMcGlinn/tree-sitter-ada)

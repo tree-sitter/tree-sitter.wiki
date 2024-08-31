@@ -287,7 +287,7 @@ This list contains all known tree-sitter parsers with publicly available repos. 
 - [prisma](https://github.com/victorhqc/tree-sitter-prisma)
 - [prolog](https://github.com/Rukiza/tree-sitter-prolog)
 - [prolog](https://codeberg.org/foxy/tree-sitter-prolog)
-- [problog](https://codeberg.org/foxy/tree-sitter-problog)
+- [problog](https://codeberg.org/foxy/tree-sitter-prolog)
 - [promela](https://github.com/siraben/tree-sitter-promela)
 - [promql](https://github.com/MichaHoffmann/tree-sitter-promql)
 - [properties](https://github.com/ObserverOfTime/tree-sitter-properties)

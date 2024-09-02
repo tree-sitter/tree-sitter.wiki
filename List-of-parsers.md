@@ -336,6 +336,7 @@ This list contains all known tree-sitter parsers with publicly available repos. 
 - [scala](https://github.com/tree-sitter/tree-sitter-scala)
 - [scfg](https://git.sr.ht/~rockorager/tree-sitter-scfg)
 - [scheme](https://github.com/6cdh/tree-sitter-scheme)
+- [scilab](https://github.com/nicolas-graves/tree-sitter-scilab)
 - [scss](https://github.com/serenadeai/tree-sitter-scss)
 - [sdml](https://github.com/sdm-lang/tree-sitter-sdml)
 - [sexp](https://github.com/AbstractMachinesLab/tree-sitter-sexp)

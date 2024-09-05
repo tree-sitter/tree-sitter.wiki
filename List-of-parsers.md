@@ -232,6 +232,7 @@ This list contains all known tree-sitter parsers with publicly available repos. 
 - [meta](https://github.com/nvim-neorg/tree-sitter-norg-meta)
 - [mlir](https://github.com/artagnon/tree-sitter-mlir)
 - [mod](https://github.com/camdencheek/tree-sitter-go-mod)
+- [modelica](https://github.com/modelicahub/tree-sitter-modelica)
 - [mojo](https://github.com/austincummings/tree-sitter-mojo)
 - [monkey](https://github.com/jamestrew/tree-sitter-monkey)
 - [move](https://github.com/tree-sitter-grammars/tree-sitter-move)

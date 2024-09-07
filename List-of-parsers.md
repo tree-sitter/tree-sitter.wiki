@@ -255,6 +255,7 @@ This list contains all known tree-sitter parsers with publicly available repos. 
 - [nu](https://github.com/nushell/tree-sitter-nu)
 - [objc](https://github.com/tree-sitter-grammars/tree-sitter-objc)
 - [objc](https://github.com/jiyee/tree-sitter-objc)
+- [objcpp](https://github.com/panicinc/tree-sitter-objcpp)
 - [ocaml](https://github.com/tree-sitter/tree-sitter-ocaml)
 - [ocamllex](https://github.com/atom-ocaml/tree-sitter-ocamllex)
 - [odin](https://github.com/tree-sitter-grammars/tree-sitter-odin)

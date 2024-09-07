@@ -312,6 +312,7 @@ This list contains all known tree-sitter parsers with publicly available repos. 
 - [query](https://github.com/the-mikedavis/tree-sitter-tsq)
 - [r](https://github.com/r-lib/tree-sitter-r)
 - [racket](https://github.com/6cdh/tree-sitter-racket)
+- [ralph](https://github.com/alephium/tree-sitter-ralph)
 - [rasi](https://github.com/Fymyte/tree-sitter-rasi)
 - [rbs](https://github.com/joker1007/tree-sitter-rbs)
 - [re2c](https://github.com/alemuller/tree-sitter-re2c)

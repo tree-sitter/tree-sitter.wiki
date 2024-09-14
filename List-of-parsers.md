@@ -220,6 +220,7 @@ This list contains all known tree-sitter parsers with publicly available repos. 
 - [make](https://github.com/alemuller/tree-sitter-make)
 - [make](https://github.com/tree-sitter-grammars/tree-sitter-make)
 - [mal](https://github.com/sogaiu/tree-sitter-mal)
+- [man-db-config](https://github.com/TornaxO7/tree-sitter-man-db-config)
 - [markdown](https://github.com/MDeiml/tree-sitter-markdown)
 - [markdown](https://github.com/ikatyang/tree-sitter-markdown)
 - [math](https://github.com/DerekStride/tree-sitter-math)

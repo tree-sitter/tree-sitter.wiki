@@ -103,6 +103,7 @@ This list contains all known tree-sitter parsers with publicly available repos. 
 - [firrtl](https://github.com/tree-sitter-grammars/tree-sitter-firrtl)
 - [firrtl](https://github.com/chipsalliance/tree-sitter-firrtl)
 - [fish](https://github.com/ram02z/tree-sitter-fish)
+- [fluent-bit](https://github.com/sh-cho/tree-sitter-fluentbit)
 - [foam](https://github.com/FoamScience/tree-sitter-foam)
 - [formula](https://github.com/siraben/tree-sitter-formula)
 - [forth](https://github.com/AlexanderBrevig/tree-sitter-forth)

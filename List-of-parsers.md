@@ -39,6 +39,7 @@ This list contains all known tree-sitter parsers with publicly available repos. 
 - [carp](https://github.com/GrayJack/tree-sitter-carp)
 - [cedar](https://github.com/chrnorm/tree-sitter-cedar)
 - [cel](https://github.com/bufbuild/tree-sitter-cel)
+- [cfengine](https://github.com/olehermanse/tree-sitter-cfengine)
 - [chatito](https://github.com/ObserverOfTime/tree-sitter-chatito)
 - [clojure](https://github.com/Tavistock/tree-sitter-clojure)
 - [clojure](https://github.com/sogaiu/tree-sitter-clojure)

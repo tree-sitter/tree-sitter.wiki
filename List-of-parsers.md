@@ -31,7 +31,7 @@ This list contains all known tree-sitter parsers with publicly available repos. 
 - [blueprint](https://gitlab.com/gabmus/tree-sitter-blueprint.git)
 - [bp](https://github.com/ambroisie/tree-sitter-bp)
 - [c3](https://github.com/zweimach/tree-sitter-c3) (archived)
-- [c3](https://github.com/cbuttner/tree-sitter-c3)
+- [c3](https://github.com/c3lang/tree-sitter-c3)
 - [c](https://github.com/tree-sitter/tree-sitter-c)
 - [cairo](https://github.com/tree-sitter-grammars/tree-sitter-cairo)
 - [cairo](https://github.com/JoranHonig/tree-sitter-cairo)

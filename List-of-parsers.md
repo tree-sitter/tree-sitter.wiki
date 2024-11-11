@@ -219,6 +219,7 @@ This list contains all known tree-sitter parsers with publicly available repos. 
 - [luau](https://github.com/polychromatist/tree-sitter-luau)
 - [m68k](https://github.com/grahambates/tree-sitter-m68k)
 - [magik](https://github.com/krn-robin/tree-sitter-magik)
+- [mail](https://github.com/stevenxxiu/tree-sitter-mail)
 - [make](https://github.com/alemuller/tree-sitter-make)
 - [make](https://github.com/tree-sitter-grammars/tree-sitter-make)
 - [mal](https://github.com/sogaiu/tree-sitter-mal)

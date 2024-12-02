@@ -349,6 +349,7 @@ This list contains all known tree-sitter parsers with publicly available repos. 
 - [sdml](https://github.com/sdm-lang/tree-sitter-sdml)
 - [sexp](https://github.com/AbstractMachinesLab/tree-sitter-sexp)
 - [slang](https://github.com/theHamsta/tree-sitter-slang)
+- [slim](https://gitlab.com/theoreichel/tree-sitter-slim)
 - [slint](https://github.com/slint-ui/slint)
 - [smali](https://github.com/tree-sitter-grammars/tree-sitter-smali)
 - [smali](https://git.sr.ht/~yotam/tree-sitter-smali)

@@ -463,6 +463,7 @@ This list contains all known tree-sitter parsers with publicly available repos. 
 - [yuck](https://github.com/Philipp-M/tree-sitter-yuck)
 - [zathurarc](https://github.com/Freed-Wu/tree-sitter-zathurarc)
 - [zeek](https://github.com/zeek/tree-sitter-zeek)
+- [zig](https://github.com/tree-sitter-grammars/tree-sitter-zig)
 - [zig](https://github.com/GrayJack/tree-sitter-zig)
 - [zig](https://github.com/maxxnino/tree-sitter-zig)
 - [zig](https://github.com/ziglibs/tree-sitter-zig)

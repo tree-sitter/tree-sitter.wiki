@@ -1,4 +1,7 @@
-This list contains all known tree-sitter parsers with publicly available repos. If a parser is missing, let us know on [Discord](https://discord.gg/w7nTvsVJhm) or [Matrix](https://matrix.to/#/#tree-sitter-chat:matrix.org).
+This list collects parsers for use with tree-sitter (ABI >= 12). If a
+parser is missing, let us know on
+[Discord](https://discord.gg/w7nTvsVJhm) or
+[Matrix](https://matrix.to/#/#tree-sitter-chat:matrix.org).
 
 - [ada](https://github.com/TamaMcGlinn/tree-sitter-ada)
 - [ada](https://github.com/briot/tree-sitter-ada)

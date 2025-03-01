@@ -44,7 +44,6 @@ This list contains all known tree-sitter parsers with publicly available repos. 
 - [chatito](https://github.com/ObserverOfTime/tree-sitter-chatito)
 - [clojure](https://github.com/Tavistock/tree-sitter-clojure)
 - [clojure](https://github.com/sogaiu/tree-sitter-clojure)
-- [clojurescript](https://github.com/sogaiu/tree-sitter-clojure)
 - [cmake](https://github.com/uyha/tree-sitter-cmake)
 - [cobol](https://github.com/Neppord/tree-sitter-cobol) (archived)
 - [cobol](https://github.com/yutaro-sakamoto/tree-sitter-cobol)

@@ -196,7 +196,6 @@ Column names and values are:
 | iex | [github.com/elixir-lang/tree-sitter-iex](https://github.com/elixir-lang/tree-sitter-iex) | 2022-01-08 | 13 | yes | no |
 | ini | [github.com/justinmk/tree-sitter-ini](https://github.com/justinmk/tree-sitter-ini) | 2025-06-03 | 14 | yes | no |
 | inko | [github.com/inko-lang/tree-sitter-inko](https://github.com/inko-lang/tree-sitter-inko) | 2025-02-21 | 14 | yes | no |
-| ipkg | [github.com/srghma/tree-sitter-ipkg](https://github.com/srghma/tree-sitter-ipkg) | 2024-11-11 | 14 | yes | yes |
 | ispc | [github.com/tree-sitter-grammars/tree-sitter-ispc](https://github.com/tree-sitter-grammars/tree-sitter-ispc) | 2023-08-14 | 14 | yes | no |
 | jack | [github.com/nverno/tree-sitter-jack](https://github.com/nverno/tree-sitter-jack) | 2024-10-03 | 14 | yes | no |
 | jakt | [github.com/demizer/tree-sitter-jakt](https://github.com/demizer/tree-sitter-jakt) | 2025-03-04 | 14 | yes | yes |

@@ -124,7 +124,7 @@ field_expression                                127
 Not only are for_statement and type_definition not the 2 largest states, but they're #7 and #10 respectively, which seems a lot better. In addition, states for everything else went down as a consequence! Binary expression being #1 makes sense, there's 18 operators to combine with two expressions. These are not large states by any means compared to what we had before.
 
 
-External Scanner Building & Debugging
+## External Scanner Building & Debugging
 
 1. If you are stuck about what/where gets advanced during what phase/state, this macro hack is worthy of using. 
 

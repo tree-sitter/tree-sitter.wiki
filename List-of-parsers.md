@@ -473,7 +473,7 @@ Column names and values are:
 | wing | [github.com/winglang/tree-sitter-wing](https://github.com/winglang/tree-sitter-wing) | 2024-09-03 | 14 | yes | yes |
 | wing | [github.com/winglang/wing](https://github.com/winglang/wing) | 2025-02-03 | - | yes | yes |
 | wit | [github.com/hh9527/tree-sitter-wit](https://github.com/hh9527/tree-sitter-wit) | 2022-10-31 | 14 | no | no |
-| wit | [github.com/liamwh/tree-sitter-wit](https://github.com/liamwh/tree-sitter-wit) | 2025-03-26 | 15 | yes | no |
+| wit | [github.com/bytecodealliance/tree-sitter-wit](https://github.com/bytecodealliance/tree-sitter-wit) | 2025-03-26 | 15 | yes | no |
 | x86asm | [github.com/bearcove/tree-sitter-x86asm](https://github.com/bearcove/tree-sitter-x86asm) | 2023-10-08 | 13 | yes | no |
 | xcompose | [github.com/tree-sitter-grammars/tree-sitter-xcompose](https://github.com/tree-sitter-grammars/tree-sitter-xcompose) | 2024-06-27 | 14 | yes | no |
 | xml | [github.com/dorgnarg/tree-sitter-xml](https://github.com/dorgnarg/tree-sitter-xml) | 2021-02-14 | 12 | yes | no |

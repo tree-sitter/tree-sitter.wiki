@@ -273,7 +273,7 @@ Column names and values are:
 | nim | [github.com/alaviss/tree-sitter-nim](https://github.com/alaviss/tree-sitter-nim) | 2024-07-11 | 14 | yes | yes |
 | nim_format_string | [github.com/aMOPel/tree-sitter-nim-format-string](https://github.com/aMOPel/tree-sitter-nim-format-string) | 2023-10-21 | 14 | yes | no |
 | ninja | [github.com/alemuller/tree-sitter-ninja](https://github.com/alemuller/tree-sitter-ninja) | 2022-01-07 | 13 | yes | no |
-| nix | [github.com/cstrahan/tree-sitter-nix](https://github.com/cstrahan/tree-sitter-nix) | 2025-03-10 | 13 | yes | yes |
+| nix | [github.com/nix-community/tree-sitter-nix](https://github.com/nix-community/tree-sitter-nix) | 2025-07-18 | 13 | yes | yes |
 | noir | [github.com/hhamud/tree-sitter-noir](https://github.com/hhamud/tree-sitter-noir) | 2023-10-22 | 14 | yes | yes |
 | nois | [github.com/nois-lang/tree-sitter-nois](https://github.com/nois-lang/tree-sitter-nois) | 2024-04-20 | 14 | yes | no |
 | norg_meta | [github.com/nvim-neorg/tree-sitter-norg-meta](https://github.com/nvim-neorg/tree-sitter-norg-meta) | 2024-04-13 | 14 | yes | no |

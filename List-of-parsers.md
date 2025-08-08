@@ -481,7 +481,6 @@ Column names and values are:
 | xml | [github.com/tree-sitter-grammars/tree-sitter-xml](https://github.com/tree-sitter-grammars/tree-sitter-xml) | 2025-06-03 | 14 | yes | yes |
 | xquery | [github.com/grantmacken/tree-sitter-xquery](https://github.com/grantmacken/tree-sitter-xquery) | 2023-06-06 | 14 | yes | no |
 | xresources | [github.com/ValdezFOmar/tree-sitter-xresources](https://github.com/ValdezFOmar/tree-sitter-xresources) | 2025-07-13 | 15 | yes | no |
-| yaml | [github.com/ikatyang/tree-sitter-yaml](https://github.com/ikatyang/tree-sitter-yaml) | 2021-05-11 | 13 | yes | yes |
 | yaml | [github.com/tree-sitter-grammars/tree-sitter-yaml](https://github.com/tree-sitter-grammars/tree-sitter-yaml) | 2025-05-28 | 14 | yes | yes |
 | yang | [github.com/Hubro/tree-sitter-yang](https://github.com/Hubro/tree-sitter-yang) | 2022-11-21 | 13 | yes | no |
 | yuck | [github.com/tree-sitter-grammars/tree-sitter-yuck](https://github.com/tree-sitter-grammars/tree-sitter-yuck) | 2024-05-05 | 14 | yes | yes |

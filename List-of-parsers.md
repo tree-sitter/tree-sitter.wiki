@@ -269,6 +269,7 @@ Column names and values are:
 | muttrc | [github.com/neomutt/tree-sitter-muttrc](https://github.com/neomutt/tree-sitter-muttrc) | 2024-08-04 | 14 | yes | no |
 | nasm | [github.com/naclsn/tree-sitter-nasm](https://github.com/naclsn/tree-sitter-nasm) | 2024-11-23 | 14 | yes | no |
 | nginx | [github.com/opa-oz/tree-sitter-nginx](https://github.com/opa-oz/tree-sitter-nginx) | 2025-01-25 | 14 | yes | yes |
+| nginx | [gitlab.com/joncoole/tree-sitter-nginx](https://gitlab.com/joncoole/tree-sitter-nginx) | 2024-10-15 | 14 | yes | yes |
 | nickel | [github.com/nickel-lang/tree-sitter-nickel](https://github.com/nickel-lang/tree-sitter-nickel) | 2025-06-02 | 15 | yes | yes |
 | nim | [github.com/alaviss/tree-sitter-nim](https://github.com/alaviss/tree-sitter-nim) | 2025-06-25 | 14 | yes | yes |
 | nim_format_string | [github.com/aMOPel/tree-sitter-nim-format-string](https://github.com/aMOPel/tree-sitter-nim-format-string) | 2023-10-21 | 14 | yes | no |

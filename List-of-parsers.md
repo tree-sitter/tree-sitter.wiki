@@ -386,7 +386,6 @@ Column names and values are:
 | soql | [github.com/aheber/tree-sitter-sfapex](https://github.com/aheber/tree-sitter-sfapex) | 2025-02-12 | 14 | yes | no |
 | sosl | [github.com/aheber/tree-sitter-sfapex](https://github.com/aheber/tree-sitter-sfapex) | 2025-02-12 | 14 | yes | no |
 | souffle | [github.com/langston-barrett/tree-sitter-souffle](https://github.com/langston-barrett/tree-sitter-souffle) | 2022-10-24 | 13 | yes | no |
-| sourcepawn | [github.com/Sarrus1/tree-sitter-sourcepawn](https://github.com/Sarrus1/tree-sitter-sourcepawn) | 2024-02-20 | 14 | yes | yes |
 | sourcepawn | [github.com/nilshelmig/tree-sitter-sourcepawn](https://github.com/nilshelmig/tree-sitter-sourcepawn) | 2025-06-14 | 14 | yes | yes |
 | sparql | [github.com/GordianDziwis/tree-sitter-sparql](https://github.com/GordianDziwis/tree-sitter-sparql) | 2024-06-24 | 13 | yes | no |
 | sql | [github.com/tjdevries/tree-sitter-sql](https://github.com/tjdevries/tree-sitter-sql) | 2021-04-06 | 13 | yes | no |

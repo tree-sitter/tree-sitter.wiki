@@ -5,7 +5,8 @@ Below is a table of collected tree-sitter parser information, though with the fo
 
 If a parser is missing, let us know on
 [Discord](https://discord.gg/w7nTvsVJhm) or
-[Matrix](https://matrix.to/#/#tree-sitter-chat:matrix.org).
+[Matrix](https://matrix.to/#/#tree-sitter-chat:matrix.org),
+or create a [discussion](https://github.com/tree-sitter/tree-sitter/discussions/new?category=grammars)
 
 ---
 

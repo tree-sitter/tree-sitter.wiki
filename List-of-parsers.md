@@ -364,7 +364,7 @@ Column names and values are:
 | satysfi | [github.com/monaqa/tree-sitter-satysfi](https://github.com/monaqa/tree-sitter-satysfi) | 2023-04-09 | 14 | yes | yes |
 | scala | [github.com/tree-sitter/tree-sitter-scala](https://github.com/tree-sitter/tree-sitter-scala) | 2025-06-08 | 14 | yes | yes |
 | scfg | [git.sr.ht/~rockorager/tree-sitter-scfg](https://git.sr.ht/~rockorager/tree-sitter-scfg) | 2024-07-10 | - | no | no |
-| scfg | [github.com/rockorager/tree-sitter-scfg](https://github.com/rockorager/tree-sitter-scfg) | 2025-01-23 | - | no | no |
+| scfg | [github.com/rockorager/tree-sitter-scfg](https://github.com/rockorager/tree-sitter-scfg) | 2025-01-23 | - | yes | no |
 | scheme | [github.com/6cdh/tree-sitter-scheme](https://github.com/6cdh/tree-sitter-scheme) | 2025-05-25 | 14 | yes | no |
 | scilab | [github.com/nicolas-graves/tree-sitter-scilab](https://github.com/nicolas-graves/tree-sitter-scilab) | 2025-01-10 | - | no | no |
 | scss | [github.com/serenadeai/tree-sitter-scss](https://github.com/serenadeai/tree-sitter-scss) | 2022-02-03 | 13 | yes | yes |

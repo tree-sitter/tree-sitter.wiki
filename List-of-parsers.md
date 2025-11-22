@@ -456,6 +456,7 @@ Column names and values are:
 | v | [github.com/vlang/v-analyzer](https://github.com/vlang/v-analyzer) | 2025-07-08 | 14 | yes | no |
 | vala | [github.com/vala-lang/tree-sitter-vala](https://github.com/vala-lang/tree-sitter-vala) | 2024-10-30 | 13 | yes | no |
 | vbnet | [github.com/CodeAnt-AI/tree-sitter-vb-dotnet](https://github.com/CodeAnt-AI/tree-sitter-vb-dotnet) | 2025-07-24 | 15 | yes | no |
+| vcl | [github.com/ntsk/tree-sitter-vcl](https://github.com/ntsk/tree-sitter-vcl) | 2025-11-22 | 15 | yes | no |
 | vento | [github.com/ventojs/tree-sitter-vento](https://github.com/ventojs/tree-sitter-vento) | 2024-12-29 | 14 | yes | yes |
 | verilog | [github.com/gmlarumbe/tree-sitter-verilog](https://github.com/gmlarumbe/tree-sitter-verilog) | 2023-01-20 | 13 | yes | no |
 | verilog | [github.com/tree-sitter/tree-sitter-verilog](https://github.com/tree-sitter/tree-sitter-verilog) | 2024-11-11 | 14 | yes | no |

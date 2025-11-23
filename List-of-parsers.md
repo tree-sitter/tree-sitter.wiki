@@ -138,6 +138,7 @@ Column names and values are:
 | gaptst | [github.com/gap-system/tree-sitter-gaptst](https://github.com/gap-system/tree-sitter-gaptst) | 2024-12-27 | 14 | yes | yes |
 | gdscript | [github.com/PrestonKnopp/tree-sitter-gdscript](https://github.com/PrestonKnopp/tree-sitter-gdscript) | 2025-07-25 | 15 | yes | yes |
 | gdshader | [github.com/GodOfAvacyn/tree-sitter-gdshader](https://github.com/GodOfAvacyn/tree-sitter-gdshader) | 2024-02-22 | 14 | yes | no |
+| gdshader | [github.com/airblast-dev/tree-sitter-gdshader](https://github.com/airblast-dev/tree-sitter-gdshader) | 2025-11-10 | 15 | yes | yes |
 | gemini | [git.sr.ht/~nbsp/tree-sitter-gemini](https://git.sr.ht/~nbsp/tree-sitter-gemini) | 2023-11-28 | 14 | yes | no |
 | gemtext | [github.com/pebbe/tree-sitter-gemtext](https://github.com/pebbe/tree-sitter-gemtext) | 2024-12-14 | 14 | yes | no |
 | ghccore | [github.com/bgamari/tree-sitter-ghc-core](https://github.com/bgamari/tree-sitter-ghc-core) | 2023-01-30 | - | no | no |

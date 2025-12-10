@@ -63,6 +63,7 @@ Column names and values are:
 | cfengine | [github.com/olehermanse/tree-sitter-cfengine](https://github.com/olehermanse/tree-sitter-cfengine) | 2025-06-03 | 14 | yes | no |
 | chatito | [github.com/tree-sitter-grammars/tree-sitter-chatito](https://github.com/tree-sitter-grammars/tree-sitter-chatito) | 2025-07-20 | 15 | yes | no |
 | chatl | [github.com/tree-sitter-grammars/tree-sitter-chatito](https://github.com/tree-sitter-grammars/tree-sitter-chatito) | 2025-07-20 | 15 | yes | no |
+| chuck | [github.com/tymbalodeon/tree-sitter-chuck](https://github.com/tymbalodeon/tree-sitter-chuck) | 2025-08-25 | 14 | yes | no |
 | circom | [github.com/Decurity/tree-sitter-circom](https://github.com/Decurity/tree-sitter-circom) | 2024-09-09 | 14 | yes | no |
 | clojure | [github.com/sogaiu/tree-sitter-clojure](https://github.com/sogaiu/tree-sitter-clojure) | 2025-06-27 | 14 | yes | no |
 | cmake | [github.com/uyha/tree-sitter-cmake](https://github.com/uyha/tree-sitter-cmake) | 2025-05-23 | 14 | yes | yes |

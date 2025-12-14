@@ -499,3 +499,4 @@ Column names and values are:
 | zig | [github.com/tree-sitter-grammars/tree-sitter-zig](https://github.com/tree-sitter-grammars/tree-sitter-zig) | 2024-12-21 | 14 | yes | no |
 | ziggy | [github.com/kristoff-it/ziggy](https://github.com/kristoff-it/ziggy) | 2025-07-23 | 14 | yes | no |
 | ziggy_schema | [github.com/kristoff-it/ziggy](https://github.com/kristoff-it/ziggy) | 2025-07-23 | 14 | yes | no |
+| zsh | [github.com/georgeharker/tree-sitter-zsh](https://github.com/georgeharker/tree-sitter-zsh) | 2025-12-13 | 15 | yes | yes |

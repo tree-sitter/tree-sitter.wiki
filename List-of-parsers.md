@@ -473,6 +473,7 @@ Column names and values are:
 | vue | [github.com/tree-sitter-grammars/tree-sitter-vue](https://github.com/tree-sitter-grammars/tree-sitter-vue) | 2023-07-04 | 14 | yes | yes |
 | wast | [github.com/wasm-lsp/tree-sitter-wasm](https://github.com/wasm-lsp/tree-sitter-wasm) | 2022-05-17 | 13 | yes | no |
 | wat | [github.com/wasm-lsp/tree-sitter-wasm](https://github.com/wasm-lsp/tree-sitter-wasm) | 2022-05-17 | 13 | yes | no |
+| wat | [github.com/g-plane/tree-sitter-wat](https://github.com/g-plane/tree-sitter-wat) | 2026-01-05 | 15 | yes | no |
 | wgsl | [github.com/gpuweb/tree-sitter-wgsl](https://github.com/gpuweb/tree-sitter-wgsl) | 2025-09-10 | - | no | yes |
 | wgsl | [github.com/mehmetoguzderin/tree-sitter-wgsl](https://github.com/mehmetoguzderin/tree-sitter-wgsl) | 2022-06-14 | 13 | yes | yes |
 | wgsl | [github.com/szebniok/tree-sitter-wgsl](https://github.com/szebniok/tree-sitter-wgsl) | 2023-01-09 | 13 | yes | yes |

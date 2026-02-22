@@ -98,6 +98,7 @@ Column names and values are:
 | dockerfile | [github.com/camdencheek/tree-sitter-dockerfile](https://github.com/camdencheek/tree-sitter-dockerfile) | 2025-01-12 | 14 | yes | yes |
 | dot | [github.com/rydesun/tree-sitter-dot](https://github.com/rydesun/tree-sitter-dot) | 2022-08-25 | 13 | yes | no |
 | doxygen | [github.com/tree-sitter-grammars/tree-sitter-doxygen](https://github.com/tree-sitter-grammars/tree-sitter-doxygen) | 2024-06-09 | 14 | yes | yes |
+| drools | [github.com/iByteABit256/tree-sitter-drools](https://github.com/iByteABit256/tree-sitter-drools) | 2026-02-22 | 15 | yes | no |
 | dtd | [github.com/tree-sitter-grammars/tree-sitter-xml](https://github.com/tree-sitter-grammars/tree-sitter-xml) | 2025-06-03 | 14 | yes | yes |
 | earthfile | [github.com/glehmann/tree-sitter-earthfile](https://github.com/glehmann/tree-sitter-earthfile) | 2025-05-02 | 14 | yes | yes |
 | ebnf | [github.com/RubixDev/ebnf](https://github.com/RubixDev/ebnf) | 2023-02-06 | 14 | yes | no |

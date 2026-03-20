@@ -61,6 +61,10 @@ Column names and values are:
 | cedar | [github.com/chrnorm/tree-sitter-cedar](https://github.com/chrnorm/tree-sitter-cedar) | 2024-07-03 | 14 | yes | no |
 | cel | [github.com/bufbuild/tree-sitter-cel](https://github.com/bufbuild/tree-sitter-cel) | 2024-02-13 | 14 | yes | no |
 | cfengine | [github.com/olehermanse/tree-sitter-cfengine](https://github.com/olehermanse/tree-sitter-cfengine) | 2025-06-03 | 14 | yes | no |
+| cfhtml | [github.com/cfmleditor/tree-sitter-cfml](https://github.com/cfmleditor/tree-sitter-cfml) | 2026-05-17 | 15 | yes | yes |
+| cfml | [github.com/cfmleditor/tree-sitter-cfml](https://github.com/cfmleditor/tree-sitter-cfml) | 2026-05-17 | 15 | yes | yes |
+| cfquery | [github.com/cfmleditor/tree-sitter-cfml](https://github.com/cfmleditor/tree-sitter-cfml) | 2026-05-17 | 15 | yes | yes |
+| cfscript | [github.com/cfmleditor/tree-sitter-cfml](https://github.com/cfmleditor/tree-sitter-cfml) | 2026-05-17 | 15 | yes | yes |
 | chatito | [github.com/tree-sitter-grammars/tree-sitter-chatito](https://github.com/tree-sitter-grammars/tree-sitter-chatito) | 2025-07-20 | 15 | yes | no |
 | chatl | [github.com/tree-sitter-grammars/tree-sitter-chatito](https://github.com/tree-sitter-grammars/tree-sitter-chatito) | 2025-07-20 | 15 | yes | no |
 | chuck | [github.com/tymbalodeon/tree-sitter-chuck](https://github.com/tymbalodeon/tree-sitter-chuck) | 2025-08-25 | 14 | yes | no |

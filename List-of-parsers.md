@@ -26,6 +26,7 @@ Column names and values are:
 | ada | [github.com/TamaMcGlinn/tree-sitter-ada](https://github.com/TamaMcGlinn/tree-sitter-ada) | 2022-06-25 | 13 | yes | no |
 | ada | [github.com/briot/tree-sitter-ada](https://github.com/briot/tree-sitter-ada) | 2024-05-23 | 14 | yes | no |
 | agda | [github.com/tree-sitter/tree-sitter-agda](https://github.com/tree-sitter/tree-sitter-agda) | 2024-11-11 | 14 | yes | yes |
+| al | [github.com/SShadowS/tree-sitter-al](https://github.com/SShadowS/tree-sitter-al) | 2026-03-24 | 15 | yes | yes |
 | angular | [github.com/dlvandenberg/tree-sitter-angular](https://github.com/dlvandenberg/tree-sitter-angular) | 2025-07-22 | 15 | yes | yes |
 | apex | [github.com/Ziemniakoss/tree-sitter-apex](https://github.com/Ziemniakoss/tree-sitter-apex) | 2022-04-16 | 13 | yes | no |
 | apex | [github.com/jsuarez-chipiron/tree-sitter-apex](https://github.com/jsuarez-chipiron/tree-sitter-apex) | 2023-05-12 | 13 | yes | no |

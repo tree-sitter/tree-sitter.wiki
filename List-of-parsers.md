@@ -267,6 +267,7 @@ Column names and values are:
 | math | [github.com/DerekStride/tree-sitter-math](https://github.com/DerekStride/tree-sitter-math) | 2021-07-31 | 13 | yes | no |
 | matlab | [github.com/mstanciu552/tree-sitter-matlab](https://github.com/mstanciu552/tree-sitter-matlab) | 2023-04-13 | 14 | yes | no |
 | matlab | [github.com/acristoffers/tree-sitter-matlab](https://github.com/acristoffers/tree-sitter-matlab) | 2025-07-19 | 15 | yes | yes |
+| mcfunction | [github.com/bbfh-dev/tree-sitter-mcfunction](https://github.com/bbfh-dev/tree-sitter-mcfunction) | 2026-03-26 | 15 | yes | no |
 | menhir | [github.com/Kerl13/tree-sitter-menhir](https://github.com/Kerl13/tree-sitter-menhir) | 2023-07-17 | 13 | yes | yes |
 | mermaid | [github.com/monaqa/tree-sitter-mermaid](https://github.com/monaqa/tree-sitter-mermaid) | 2024-04-23 | 14 | yes | no |
 | meson | [github.com/staysail/tree-sitter-meson](https://github.com/staysail/tree-sitter-meson) | 2022-11-02 | 14 | yes | no |

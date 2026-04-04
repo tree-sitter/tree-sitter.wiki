@@ -457,7 +457,7 @@ Column names and values are:
 | udev | [github.com/tree-sitter-grammars/tree-sitter-udev](https://github.com/tree-sitter-grammars/tree-sitter-udev) | 2025-07-18 | 15 | yes | no |
 | ungrammar | [github.com/tree-sitter-grammars/tree-sitter-ungrammar](https://github.com/tree-sitter-grammars/tree-sitter-ungrammar) | 2023-02-27 | 14 | yes | no |
 | unifieddiff | [github.com/monaqa/tree-sitter-unifieddiff](https://github.com/monaqa/tree-sitter-unifieddiff) | 2022-12-23 | 14 | yes | yes |
-| unifieddiff | [github.com/hsaliak/tree-sitter-unified-diff](https://github.com/hsaliak/tree-sitter-unified-diff) | 2026-03-12 | 14 | yes | no |
+| unified_diff | [github.com/hsaliak/tree-sitter-unified-diff](https://github.com/hsaliak/tree-sitter-unified-diff) | 2026-03-12 | 14 | yes | no |
 | unison | [github.com/kylegoetz/tree-sitter-unison](https://github.com/kylegoetz/tree-sitter-unison) | 2025-03-05 | 14 | yes | yes |
 | usd | [github.com/ColinKennedy/tree-sitter-usd](https://github.com/ColinKennedy/tree-sitter-usd) | 2024-04-28 | 14 | yes | no |
 | uxntal | [github.com/Jummit/tree-sitter-uxntal](https://github.com/Jummit/tree-sitter-uxntal) | 2024-03-23 | 14 | yes | no |

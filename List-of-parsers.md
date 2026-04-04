@@ -365,6 +365,7 @@ Column names and values are:
 | robots | [github.com/opa-oz/tree-sitter-robots-txt](https://github.com/opa-oz/tree-sitter-robots-txt) | 2024-06-29 | 14 | yes | yes |
 | roc | [github.com/faldor20/tree-sitter-roc](https://github.com/faldor20/tree-sitter-roc) | 2025-06-30 | 14 | yes | yes |
 | ron | [github.com/tree-sitter-grammars/tree-sitter-ron](https://github.com/tree-sitter-grammars/tree-sitter-ron) | 2024-05-05 | 14 | yes | yes |
+| ros_interface | [github.com/SuperJappie08/tree-sitter-ros-interface](https://github.com/SuperJappie08/tree-sitter-ros-interface) | 2026-03-20 | 15 | yes | no |
 | rst | [github.com/stsewd/tree-sitter-rst](https://github.com/stsewd/tree-sitter-rst) | 2025-02-23 | 14 | yes | yes |
 | rtf | [github.com/GoodNotes/tree-sitter-rtf](https://github.com/GoodNotes/tree-sitter-rtf) | 2024-10-16 | - | no | no |
 | ruby | [github.com/tree-sitter/tree-sitter-ruby](https://github.com/tree-sitter/tree-sitter-ruby) | 2025-01-30 | 14 | yes | yes |

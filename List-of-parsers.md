@@ -94,6 +94,7 @@ Column names and values are:
 | d | [github.com/gdamore/tree-sitter-d](https://github.com/gdamore/tree-sitter-d) | 2025-06-29 | 14 | yes | yes |
 | dafny | [github.com/hath995/tree-sitter-dafny](https://github.com/hath995/tree-sitter-dafny) | 2026-03-23 | 14 | yes | yes |
 | dart | [github.com/UserNobody14/tree-sitter-dart](https://github.com/UserNobody14/tree-sitter-dart) | 2025-02-28 | 14 | yes | yes |
+| dbml | [github.com/gsihaj5/tree-sitter-dbml](https://github.com/gsihaj5/tree-sitter-dbml) | 2026-01-08 | 15 | yes | no |
 | desktop | [github.com/ValdezFOmar/tree-sitter-desktop](https://github.com/ValdezFOmar/tree-sitter-desktop) | 2025-07-13 | 15 | yes | no |
 | devicetree | [github.com/joelspadin/tree-sitter-devicetree](https://github.com/joelspadin/tree-sitter-devicetree) | 2025-02-24 | 14 | yes | no |
 | dhall | [github.com/jbellerb/tree-sitter-dhall](https://github.com/jbellerb/tree-sitter-dhall) | 2025-04-13 | 15 | yes | yes |

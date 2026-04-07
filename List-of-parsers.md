@@ -23,6 +23,7 @@ Column names and values are:
 
 | name | url | last commit date | abi | grammar.json | external scanner |
 | --- | --- | --- | --- | --- | --- |
+| abl | [github.com/usagi-coffee/tree-sitter-abl](https://github.com/usagi-coffee/tree-sitter-abl) | 2026-04-07 | 15 | yes | yes |
 | ada | [github.com/TamaMcGlinn/tree-sitter-ada](https://github.com/TamaMcGlinn/tree-sitter-ada) | 2022-06-25 | 13 | yes | no |
 | ada | [github.com/briot/tree-sitter-ada](https://github.com/briot/tree-sitter-ada) | 2024-05-23 | 14 | yes | no |
 | agda | [github.com/tree-sitter/tree-sitter-agda](https://github.com/tree-sitter/tree-sitter-agda) | 2024-11-11 | 14 | yes | yes |

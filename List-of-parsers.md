@@ -49,6 +49,7 @@ Column names and values are:
 | bison | [gitlab.com/btuin2/tree-sitter-bison](https://gitlab.com/btuin2/tree-sitter-bison) | 2024-01-13 | 14 | yes | yes |
 | bitbake | [github.com/tree-sitter-grammars/tree-sitter-bitbake](https://github.com/tree-sitter-grammars/tree-sitter-bitbake) | 2024-04-27 | 14 | yes | yes |
 | blueprint | [gitlab.com/gabmus/tree-sitter-blueprint.git](https://gitlab.com/gabmus/tree-sitter-blueprint.git) | 2025-07-08 | 14 | yes | no |
+| boogie | [github.com/katrinafyi/tree-sitter-boogie](https://github.com/katrinafyi/tree-sitter-boogie) | 2026-03-25 | 15 | no | no |
 | bp | [github.com/ambroisie/tree-sitter-bp](https://github.com/ambroisie/tree-sitter-bp) | 2025-04-02 | 15 | yes | no |
 | brightscript | [github.com/ajdelcimmuto/tree-sitter-brightscript](https://github.com/ajdelcimmuto/tree-sitter-brightscript) | 2025-07-17 | 14 | yes | no |
 | c | [github.com/tree-sitter/tree-sitter-c](https://github.com/tree-sitter/tree-sitter-c) | 2025-05-24 | 15 | yes | no |

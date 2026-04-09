@@ -1,6 +1,6 @@
 Below is a table of collected tree-sitter parser information, though with the following constraints:
 
-* ABI >= 12 (or unknown and last commit date is 2020 or later)
+* ABI >= 13 (or unknown and last commit date is 2020 or later)
 * If the parser uses an external scanner, that must be implemented in `C` (as non-`C` implementations are no longer supported)
 
 If a parser is missing, let us know on

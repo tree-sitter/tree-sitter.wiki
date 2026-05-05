@@ -328,6 +328,7 @@ Column names and values are:
 | poe_filter | [github.com/tree-sitter-grammars/tree-sitter-poe-filter](https://github.com/tree-sitter-grammars/tree-sitter-poe-filter) | 2025-06-29 | 14 | yes | no |
 | pony | [github.com/tree-sitter-grammars/tree-sitter-pony](https://github.com/tree-sitter-grammars/tree-sitter-pony) | 2024-04-20 | 14 | yes | yes |
 | powershell | [github.com/airbus-cert/tree-sitter-powershell](https://github.com/airbus-cert/tree-sitter-powershell) | 2025-07-16 | 14 | yes | yes |
+| powershell | [github.com/wharflab/tree-sitter-powershell](https://github.com/wharflab/tree-sitter-powershell) | 2026-05-05 | 14 | yes | yes |
 | printf | [github.com/tree-sitter-grammars/tree-sitter-printf](https://github.com/tree-sitter-grammars/tree-sitter-printf) | 2025-07-16 | 14 | yes | no |
 | prisma | [github.com/victorhqc/tree-sitter-prisma](https://github.com/victorhqc/tree-sitter-prisma) | 2025-01-24 | 14 | yes | no |
 | problog | [codeberg.org/foxy/tree-sitter-prolog](https://codeberg.org/foxy/tree-sitter-prolog) | 2025-03-23 | 14 | yes | no |

@@ -78,6 +78,7 @@ Column names and values are:
 | cobol | [github.com/yutaro-sakamoto/tree-sitter-cobol](https://github.com/yutaro-sakamoto/tree-sitter-cobol) | 2024-12-17 | 14 | yes | yes |
 | comment | [github.com/stsewd/tree-sitter-comment](https://github.com/stsewd/tree-sitter-comment) | 2025-05-03 | 15 | yes | yes |
 | commonlisp | [github.com/theHamsta/tree-sitter-commonlisp](https://github.com/theHamsta/tree-sitter-commonlisp) | 2025-03-16 | 14 | yes | no |
+| containerfile | [github.com/wharflab/tree-sitter-containerfile](https://github.com/wharflab/tree-sitter-containerfile) | 2026-04-28 | 14 | yes | yes |
 | context | [github.com/pmazaitis/tree-sitter-context_en](https://github.com/pmazaitis/tree-sitter-context_en) | 2024-08-13 | 14 | yes | yes |
 | cooklang | [github.com/addcninblue/tree-sitter-cooklang](https://github.com/addcninblue/tree-sitter-cooklang) | 2024-05-03 | 14 | yes | yes |
 | core_schema | [github.com/tree-sitter-grammars/tree-sitter-yaml](https://github.com/tree-sitter-grammars/tree-sitter-yaml) | 2025-05-28 | 14 | yes | no |

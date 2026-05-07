@@ -41,6 +41,7 @@ Column names and values are:
 | awk | [github.com/Beaglefoot/tree-sitter-awk](https://github.com/Beaglefoot/tree-sitter-awk) | 2024-11-02 | 14 | yes | yes |
 | bash | [github.com/tree-sitter/tree-sitter-bash](https://github.com/tree-sitter/tree-sitter-bash) | 2025-06-04 | 15 | yes | yes |
 | bass | [github.com/vito/tree-sitter-bass](https://github.com/vito/tree-sitter-bass) | 2024-05-03 | 14 | yes | no |
+| batch | [github.com/wharflab/tree-sitter-batch](https://github.com/wharflab/tree-sitter-batch) | 2026-04-26 | 14 | yes | no |
 | bazelrc | [github.com/zaucy/tree-sitter-bazelrc](https://github.com/zaucy/tree-sitter-bazelrc) | 2024-04-01 | 14 | yes | no |
 | beancount | [github.com/zwpaper/tree-sitter-beancount](https://github.com/zwpaper/tree-sitter-beancount) | 2022-03-01 | 13 | yes | no |
 | beancount | [github.com/yagebu/tree-sitter-beancount](https://github.com/yagebu/tree-sitter-beancount) | 2025-06-05 | 15 | yes | no |

@@ -178,6 +178,7 @@ Column names and values are:
 | gowork | [github.com/omertuc/tree-sitter-go-work](https://github.com/omertuc/tree-sitter-go-work) | 2022-10-04 | 13 | yes | no |
 | gpg | [github.com/tree-sitter-grammars/tree-sitter-gpg-config](https://github.com/tree-sitter-grammars/tree-sitter-gpg-config) | 2025-07-19 | 15 | yes | no |
 | graphql | [github.com/bkegley/tree-sitter-graphql](https://github.com/bkegley/tree-sitter-graphql) | 2021-05-10 | 13 | yes | no |
+| graphql | [github.com/11bit/tree-sitter-graphql](https://github.com/11bit/tree-sitter-graphql) | 2024-03-12 | 14 | yes | no |
 | gren | [github.com/MaeBrooks/tree-sitter-gren](https://github.com/MaeBrooks/tree-sitter-gren) | 2025-05-03 | 14 | yes | yes |
 | groovy | [github.com/Decodetalkers/tree-sitter-groovy](https://github.com/Decodetalkers/tree-sitter-groovy) | 2024-05-16 | - | no | no |
 | groovy | [github.com/murtaza64/tree-sitter-groovy](https://github.com/murtaza64/tree-sitter-groovy) | 2025-01-22 | 14 | yes | no |

@@ -379,6 +379,7 @@ Column names and values are:
 | ruby | [github.com/tree-sitter/tree-sitter-ruby](https://github.com/tree-sitter/tree-sitter-ruby) | 2025-01-30 | 14 | yes | yes |
 | runescript | [github.com/2004Scape/tree-sitter-runescript](https://github.com/2004Scape/tree-sitter-runescript) | 2024-11-06 | 14 | yes | yes |
 | rust | [github.com/tree-sitter/tree-sitter-rust](https://github.com/tree-sitter/tree-sitter-rust) | 2025-04-02 | 15 | yes | yes |
+| sas | [github.com/ix-infrastructure/tree-sitter-sas](https://github.com/ix-infrastructure/tree-sitter-sas) | 2026-05-22 | 14 | yes | yes |
 | satysfi | [github.com/monaqa/tree-sitter-satysfi](https://github.com/monaqa/tree-sitter-satysfi) | 2023-04-09 | 14 | yes | yes |
 | scala | [github.com/tree-sitter/tree-sitter-scala](https://github.com/tree-sitter/tree-sitter-scala) | 2025-06-08 | 14 | yes | yes |
 | scfg | [git.sr.ht/~rockorager/tree-sitter-scfg](https://git.sr.ht/~rockorager/tree-sitter-scfg) | 2024-07-10 | - | no | no |

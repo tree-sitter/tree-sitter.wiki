@@ -73,6 +73,7 @@ Column names and values are:
 | chatl | [github.com/tree-sitter-grammars/tree-sitter-chatito](https://github.com/tree-sitter-grammars/tree-sitter-chatito) | 2025-07-20 | 15 | yes | no |
 | chuck | [github.com/tymbalodeon/tree-sitter-chuck](https://github.com/tymbalodeon/tree-sitter-chuck) | 2025-08-25 | 14 | yes | no |
 | circom | [github.com/Decurity/tree-sitter-circom](https://github.com/Decurity/tree-sitter-circom) | 2024-09-09 | 14 | yes | no |
+| clean | [github.com/ishaq2321/tree-sitter-clean](https://github.com/ishaq2321/tree-sitter-clean) | 2025-07-06 | 15 | yes | yes |
 | clojure | [github.com/sogaiu/tree-sitter-clojure](https://github.com/sogaiu/tree-sitter-clojure) | 2025-06-27 | 14 | yes | no |
 | cmake | [github.com/uyha/tree-sitter-cmake](https://github.com/uyha/tree-sitter-cmake) | 2025-05-23 | 14 | yes | yes |
 | cobol | [github.com/Neppord/tree-sitter-cobol](https://github.com/Neppord/tree-sitter-cobol) | 2020-07-06 | - | no | no |

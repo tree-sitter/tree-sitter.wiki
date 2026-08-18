@@ -62,6 +62,7 @@ Column names and values are:
 | cairo | [github.com/JoranHonig/tree-sitter-cairo](https://github.com/JoranHonig/tree-sitter-cairo) | 2022-12-14 | 14 | yes | no |
 | cairo | [github.com/tree-sitter-grammars/tree-sitter-cairo](https://github.com/tree-sitter-grammars/tree-sitter-cairo) | 2024-04-27 | 14 | yes | yes |
 | capnp | [github.com/tree-sitter-grammars/tree-sitter-capnp](https://github.com/tree-sitter-grammars/tree-sitter-capnp) | 2024-04-20 | 14 | yes | no |
+| carve | [github.com/markup-cave/tree-sitter-carve](https://github.com/markup-carve/tree-sitter-carve) | 2026-08-18 | 14 | yes | yes |
 | cedar | [github.com/chrnorm/tree-sitter-cedar](https://github.com/chrnorm/tree-sitter-cedar) | 2024-07-03 | 14 | yes | no |
 | cel | [github.com/bufbuild/tree-sitter-cel](https://github.com/bufbuild/tree-sitter-cel) | 2024-02-13 | 14 | yes | no |
 | cfengine | [github.com/olehermanse/tree-sitter-cfengine](https://github.com/olehermanse/tree-sitter-cfengine) | 2025-06-03 | 14 | yes | no |

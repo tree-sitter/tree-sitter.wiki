@@ -332,6 +332,8 @@ Column names and values are:
 | pod | [github.com/tree-sitter-perl/tree-sitter-pod](https://github.com/tree-sitter-perl/tree-sitter-pod) | 2024-08-23 | - | no | yes |
 | poe_filter | [github.com/tree-sitter-grammars/tree-sitter-poe-filter](https://github.com/tree-sitter-grammars/tree-sitter-poe-filter) | 2025-06-29 | 14 | yes | no |
 | pony | [github.com/tree-sitter-grammars/tree-sitter-pony](https://github.com/tree-sitter-grammars/tree-sitter-pony) | 2024-04-20 | 14 | yes | yes |
+| posix_sed_bre | [github.com/konomanoasa/tree-sitter-posix-sed](https://github.com/konomanoasa/tree-sitter-posix-sed) | 2026-08-15 | 15 | yes | yes |
+| posix_sed_ere | [github.com/konomanoasa/tree-sitter-posix-sed](https://github.com/konomanoasa/tree-sitter-posix-sed) | 2026-08-15 | 15 | yes | yes |
 | powershell | [github.com/airbus-cert/tree-sitter-powershell](https://github.com/airbus-cert/tree-sitter-powershell) | 2025-07-16 | 14 | yes | yes |
 | powershell | [github.com/wharflab/tree-sitter-powershell](https://github.com/wharflab/tree-sitter-powershell) | 2026-05-05 | 14 | yes | yes |
 | printf | [github.com/tree-sitter-grammars/tree-sitter-printf](https://github.com/tree-sitter-grammars/tree-sitter-printf) | 2025-07-16 | 14 | yes | no |

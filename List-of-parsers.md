@@ -358,6 +358,7 @@ Column names and values are:
 | query | [github.com/tree-sitter-grammars/tree-sitter-query](https://github.com/tree-sitter-grammars/tree-sitter-query) | 2025-06-15 | 15 | yes | no |
 | r | [github.com/r-lib/tree-sitter-r](https://github.com/r-lib/tree-sitter-r) | 2025-06-27 | 14 | yes | yes |
 | racket | [github.com/6cdh/tree-sitter-racket](https://github.com/6cdh/tree-sitter-racket) | 2025-05-17 | 14 | yes | yes |
+| radvd | [github.com/mdspan/tree-sitter-radvd](https://github.com/mdspan/tree-sitter-radvd) | 2026-08-25 | 15 | yes | no |
 | ralph | [github.com/alephium/tree-sitter-ralph](https://github.com/alephium/tree-sitter-ralph) | 2024-06-24 | 14 | yes | no |
 | rasi | [github.com/Fymyte/tree-sitter-rasi](https://github.com/Fymyte/tree-sitter-rasi) | 2025-04-13 | 15 | yes | no |
 | razor | [github.com/tris203/tree-sitter-razor](https://github.com/tris203/tree-sitter-razor) | 2025-02-17 | 14 | yes | yes |

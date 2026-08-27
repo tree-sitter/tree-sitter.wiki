@@ -397,6 +397,7 @@ Column names and values are:
 | sed_ere | [github.com/konomanoasa/tree-sitter-sed](https://github.com/konomanoasa/tree-sitter-sed) | 2026-08-26 | 15 | yes | yes |
 | sexp | [github.com/AbstractMachinesLab/tree-sitter-sexp](https://github.com/AbstractMachinesLab/tree-sitter-sexp) | 2020-12-05 | 12 | yes | no |
 | sflog | [github.com/aheber/tree-sitter-sfapex](https://github.com/aheber/tree-sitter-sfapex) | 2025-02-12 | 14 | yes | no |
+| sh | [github.com/konomanoasa/tree-sitter-sh](https://github.com/konomanoasa/tree-sitter-sh) | 2026-08-26 | 15 | yes | yes |
 | slang | [github.com/theHamsta/tree-sitter-slang](https://github.com/theHamsta/tree-sitter-slang) | 2025-06-03 | 14 | yes | yes |
 | slim | [github.com/theoo/tree-sitter-slim](https://github.com/theoo/tree-sitter-slim) | 2025-06-15 | 14 | yes | yes |
 | slint | [github.com/slint-ui/slint](https://github.com/slint-ui/slint) | 2025-06-20 | - | no | no |

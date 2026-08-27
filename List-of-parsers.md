@@ -332,8 +332,6 @@ Column names and values are:
 | pod | [github.com/tree-sitter-perl/tree-sitter-pod](https://github.com/tree-sitter-perl/tree-sitter-pod) | 2024-08-23 | - | no | yes |
 | poe_filter | [github.com/tree-sitter-grammars/tree-sitter-poe-filter](https://github.com/tree-sitter-grammars/tree-sitter-poe-filter) | 2025-06-29 | 14 | yes | no |
 | pony | [github.com/tree-sitter-grammars/tree-sitter-pony](https://github.com/tree-sitter-grammars/tree-sitter-pony) | 2024-04-20 | 14 | yes | yes |
-| posix_sed_bre | [github.com/konomanoasa/tree-sitter-posix-sed](https://github.com/konomanoasa/tree-sitter-posix-sed) | 2026-08-15 | 15 | yes | yes |
-| posix_sed_ere | [github.com/konomanoasa/tree-sitter-posix-sed](https://github.com/konomanoasa/tree-sitter-posix-sed) | 2026-08-15 | 15 | yes | yes |
 | powershell | [github.com/airbus-cert/tree-sitter-powershell](https://github.com/airbus-cert/tree-sitter-powershell) | 2025-07-16 | 14 | yes | yes |
 | powershell | [github.com/wharflab/tree-sitter-powershell](https://github.com/wharflab/tree-sitter-powershell) | 2026-05-05 | 14 | yes | yes |
 | printf | [github.com/tree-sitter-grammars/tree-sitter-printf](https://github.com/tree-sitter-grammars/tree-sitter-printf) | 2025-07-16 | 14 | yes | no |
@@ -395,6 +393,8 @@ Column names and values are:
 | scilab | [github.com/nicolas-graves/tree-sitter-scilab](https://github.com/nicolas-graves/tree-sitter-scilab) | 2025-01-10 | - | no | no |
 | scss | [github.com/serenadeai/tree-sitter-scss](https://github.com/serenadeai/tree-sitter-scss) | 2022-02-03 | 13 | yes | yes |
 | sdml | [github.com/sdm-lang/tree-sitter-sdml](https://github.com/sdm-lang/tree-sitter-sdml) | 2025-05-27 | 14 | yes | no |
+| sed | [github.com/konomanoasa/tree-sitter-sed](https://github.com/konomanoasa/tree-sitter-sed) | 2026-08-26 | 15 | yes | yes |
+| sed_ere | [github.com/konomanoasa/tree-sitter-sed](https://github.com/konomanoasa/tree-sitter-sed) | 2026-08-26 | 15 | yes | yes |
 | sexp | [github.com/AbstractMachinesLab/tree-sitter-sexp](https://github.com/AbstractMachinesLab/tree-sitter-sexp) | 2020-12-05 | 12 | yes | no |
 | sflog | [github.com/aheber/tree-sitter-sfapex](https://github.com/aheber/tree-sitter-sfapex) | 2025-02-12 | 14 | yes | no |
 | slang | [github.com/theHamsta/tree-sitter-slang](https://github.com/theHamsta/tree-sitter-slang) | 2025-06-03 | 14 | yes | yes |

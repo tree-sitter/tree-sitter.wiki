@@ -53,6 +53,7 @@ Column names and values are:
 | blueprint | [gitlab.com/gabmus/tree-sitter-blueprint.git](https://gitlab.com/gabmus/tree-sitter-blueprint.git) | 2025-07-08 | 14 | yes | no |
 | boogie | [github.com/katrinafyi/tree-sitter-boogie](https://github.com/katrinafyi/tree-sitter-boogie) | 2026-03-25 | 15 | no | no |
 | bp | [github.com/ambroisie/tree-sitter-bp](https://github.com/ambroisie/tree-sitter-bp) | 2025-04-02 | 15 | yes | no |
+| bpftrace | [github.com/sgruszka/tree-sitter-bpftrace](https://github.com/sgruszka/tree-sitter-bpftrace) | 2026-10-21 | 15 | yes | yes |
 | brightscript | [github.com/ajdelcimmuto/tree-sitter-brightscript](https://github.com/ajdelcimmuto/tree-sitter-brightscript) | 2025-07-17 | 14 | yes | no |
 | c | [github.com/tree-sitter/tree-sitter-c](https://github.com/tree-sitter/tree-sitter-c) | 2025-05-24 | 15 | yes | no |
 | c3 | [github.com/zweimach/tree-sitter-c3](https://github.com/zweimach/tree-sitter-c3) | 2024-02-17 | 14 | yes | no |

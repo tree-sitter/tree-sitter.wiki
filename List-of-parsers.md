@@ -459,6 +459,7 @@ Column names and values are:
 | todotxt | [github.com/arnarg/tree-sitter-todotxt](https://github.com/arnarg/tree-sitter-todotxt) | 2024-01-15 | 13 | yes | no |
 | toml | [github.com/ikatyang/tree-sitter-toml](https://github.com/ikatyang/tree-sitter-toml) | 2021-05-11 | 13 | yes | yes |
 | toml | [github.com/tree-sitter-grammars/tree-sitter-toml](https://github.com/tree-sitter-grammars/tree-sitter-toml) | 2024-12-02 | 14 | yes | yes |
+| tptp | [github.com/jcschuster/lang-tptp](https://github.com/jcschuster/lang-tptp) | 2026-10-20 | 15 | yes | no |
 | tsq | [github.com/the-mikedavis/tree-sitter-tsq](https://github.com/the-mikedavis/tree-sitter-tsq) | 2022-07-03 | 13 | yes | no |
 | tsq | [github.com/tree-sitter/tree-sitter-tsq](https://github.com/tree-sitter/tree-sitter-tsq) | 2024-02-24 | 13 | yes | no |
 | tsv | [github.com/tree-sitter-grammars/tree-sitter-csv](https://github.com/tree-sitter-grammars/tree-sitter-csv) | 2024-04-27 | 14 | yes | no |

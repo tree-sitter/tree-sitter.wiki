@@ -40,6 +40,7 @@ Column names and values are:
 | authzed | [github.com/mleonidas/tree-sitter-authzed](https://github.com/mleonidas/tree-sitter-authzed) | 2023-10-06 | 14 | yes | no |
 | awk | [github.com/Beaglefoot/tree-sitter-awk](https://github.com/Beaglefoot/tree-sitter-awk) | 2024-11-02 | 14 | yes | yes |
 | bash | [github.com/tree-sitter/tree-sitter-bash](https://github.com/tree-sitter/tree-sitter-bash) | 2025-06-04 | 15 | yes | yes |
+| bash | [github.com/konomanoasa/tree-sitter-bash](https://github.com/konomanoasa/tree-sitter-bash) | 2026-10-25 | 15 | yes | yes |
 | bass | [github.com/vito/tree-sitter-bass](https://github.com/vito/tree-sitter-bass) | 2024-05-03 | 14 | yes | no |
 | batch | [github.com/wharflab/tree-sitter-batch](https://github.com/wharflab/tree-sitter-batch) | 2026-04-26 | 14 | yes | no |
 | bazelrc | [github.com/zaucy/tree-sitter-bazelrc](https://github.com/zaucy/tree-sitter-bazelrc) | 2024-04-01 | 14 | yes | no |
@@ -101,6 +102,7 @@ Column names and values are:
 | d | [github.com/gdamore/tree-sitter-d](https://github.com/gdamore/tree-sitter-d) | 2025-06-29 | 14 | yes | yes |
 | dafny | [github.com/hath995/tree-sitter-dafny](https://github.com/hath995/tree-sitter-dafny) | 2026-03-23 | 14 | yes | yes |
 | dart | [github.com/UserNobody14/tree-sitter-dart](https://github.com/UserNobody14/tree-sitter-dart) | 2025-02-28 | 14 | yes | yes |
+| dash | [github.com/konomanoasa/tree-sitter-dash](https://github.com/konomanoasa/tree-sitter-dash) | 2026-10-25 | 15 | yes | yes |
 | dbml | [github.com/gsihaj5/tree-sitter-dbml](https://github.com/gsihaj5/tree-sitter-dbml) | 2026-01-08 | 15 | yes | no |
 | desktop | [github.com/ValdezFOmar/tree-sitter-desktop](https://github.com/ValdezFOmar/tree-sitter-desktop) | 2025-07-13 | 15 | yes | no |
 | devicetree | [github.com/joelspadin/tree-sitter-devicetree](https://github.com/joelspadin/tree-sitter-devicetree) | 2025-02-24 | 14 | yes | no |
@@ -534,3 +536,4 @@ Column names and values are:
 | ziggy | [github.com/kristoff-it/ziggy](https://github.com/kristoff-it/ziggy) | 2025-07-23 | 14 | yes | no |
 | ziggy_schema | [github.com/kristoff-it/ziggy](https://github.com/kristoff-it/ziggy) | 2025-07-23 | 14 | yes | no |
 | zsh | [github.com/georgeharker/tree-sitter-zsh](https://github.com/georgeharker/tree-sitter-zsh) | 2025-12-13 | 15 | yes | yes |
+| zsh | [github.com/konomanoasa/tree-sitter-zsh](https://github.com/konomanoasa/tree-sitter-zsh) | 2026-10-25 | 15 | yes | yes |

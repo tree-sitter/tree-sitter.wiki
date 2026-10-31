@@ -78,6 +78,7 @@ Column names and values are:
 | circom | [github.com/Decurity/tree-sitter-circom](https://github.com/Decurity/tree-sitter-circom) | 2024-09-09 | 14 | yes | no |
 | clean | [github.com/ishaq2321/tree-sitter-clean](https://github.com/ishaq2321/tree-sitter-clean) | 2026-07-06 | 15 | yes | yes |
 | clojure | [github.com/sogaiu/tree-sitter-clojure](https://github.com/sogaiu/tree-sitter-clojure) | 2025-06-27 | 14 | yes | no |
+| clojure | [github.com/grammar-orchard/tree-sitter-clojure-orchard](https://github.com/grammar-orchard/tree-sitter-clojure-orchard) | 2026-10-29 | 14 | yes | no |
 | cmake | [github.com/uyha/tree-sitter-cmake](https://github.com/uyha/tree-sitter-cmake) | 2025-05-23 | 14 | yes | yes |
 | cobol | [github.com/Neppord/tree-sitter-cobol](https://github.com/Neppord/tree-sitter-cobol) | 2020-07-06 | - | no | no |
 | cobol | [github.com/yutaro-sakamoto/tree-sitter-cobol](https://github.com/yutaro-sakamoto/tree-sitter-cobol) | 2024-12-17 | 14 | yes | yes |
@@ -95,6 +96,7 @@ Column names and values are:
 | crystal | [github.com/will/tree-sitter-crystal](https://github.com/will/tree-sitter-crystal) | 2021-09-02 | 13 | yes | no |
 | crystal | [github.com/keidax/tree-sitter-crystal](https://github.com/keidax/tree-sitter-crystal) | 2024-12-22 | 14 | yes | yes |
 | css | [github.com/tree-sitter/tree-sitter-css](https://github.com/tree-sitter/tree-sitter-css) | 2025-01-30 | 14 | yes | yes |
+| css | [github.com/grammar-orchard/tree-sitter-css-orchard](https://github.com/grammar-orchard/tree-sitter-css-orchard) | 2026-10-29 | 14 |yes | yes |
 | csv | [github.com/tree-sitter-grammars/tree-sitter-csv](https://github.com/tree-sitter-grammars/tree-sitter-csv) | 2024-04-27 | 14 | yes | no |
 | cuda | [github.com/tree-sitter-grammars/tree-sitter-cuda](https://github.com/tree-sitter-grammars/tree-sitter-cuda) | 2025-03-16 | 14 | yes | yes |
 | cue | [github.com/eonpatapon/tree-sitter-cue](https://github.com/eonpatapon/tree-sitter-cue) | 2025-02-03 | 14 | yes | yes |
@@ -102,6 +104,7 @@ Column names and values are:
 | d | [github.com/gdamore/tree-sitter-d](https://github.com/gdamore/tree-sitter-d) | 2025-06-29 | 14 | yes | yes |
 | dafny | [github.com/hath995/tree-sitter-dafny](https://github.com/hath995/tree-sitter-dafny) | 2026-03-23 | 14 | yes | yes |
 | dart | [github.com/UserNobody14/tree-sitter-dart](https://github.com/UserNobody14/tree-sitter-dart) | 2025-02-28 | 14 | yes | yes |
+| dart | [github.com/grammar-orchard/tree-sitter-dart-orchard](https://github.com/grammar-orchard/tree-sitter-dart-orchard) | 2026-10-29 | 14 | yes | yes |
 | dash | [github.com/konomanoasa/tree-sitter-dash](https://github.com/konomanoasa/tree-sitter-dash) | 2026-10-25 | 15 | yes | yes |
 | dbml | [github.com/gsihaj5/tree-sitter-dbml](https://github.com/gsihaj5/tree-sitter-dbml) | 2026-01-08 | 15 | yes | no |
 | desktop | [github.com/ValdezFOmar/tree-sitter-desktop](https://github.com/ValdezFOmar/tree-sitter-desktop) | 2025-07-13 | 15 | yes | no |
@@ -177,7 +180,9 @@ Column names and values are:
 | goctl | [github.com/chaozwn/tree-sitter-goctl](https://github.com/chaozwn/tree-sitter-goctl) | 2024-08-14 | 14 | yes | no |
 | godot_resource | [github.com/PrestonKnopp/tree-sitter-godot-resource](https://github.com/PrestonKnopp/tree-sitter-godot-resource) | 2025-05-27 | 14 | yes | yes |
 | gomod | [github.com/camdencheek/tree-sitter-go-mod](https://github.com/camdencheek/tree-sitter-go-mod) | 2025-01-12 | 14 | yes | no |
+| gomod | [github.com/grammar-orchard/tree-sitter-gomod-orchard](https://github.com/grammar-orchard/tree-sitter-gomod-orchard) | 2026-10-29 | 14 | yes | no |
 | gosum | [github.com/tree-sitter-grammars/tree-sitter-go-sum](https://github.com/tree-sitter-grammars/tree-sitter-go-sum) | 2025-07-09 | 14 | yes | no |
+| gosum | [github.com/grammar-orchard/tree-sitter-gosum-orchard](https://github.com/grammar-orchard/tree-sitter-gosum-orchard) | 2026-10-29 | 14 | yes | no |
 | gotmpl | [github.com/dannylongeuay/tree-sitter-go-template](https://github.com/dannylongeuay/tree-sitter-go-template) | 2022-07-19 | 13 | yes | no |
 | gotmpl | [github.com/ngalaiko/tree-sitter-go-template](https://github.com/ngalaiko/tree-sitter-go-template) | 2025-01-29 | 14 | yes | no |
 | gowork | [github.com/omertuc/tree-sitter-go-work](https://github.com/omertuc/tree-sitter-go-work) | 2022-10-04 | 13 | yes | no |
@@ -224,6 +229,7 @@ Column names and values are:
 | janet | [github.com/GrayJack/tree-sitter-janet](https://github.com/GrayJack/tree-sitter-janet) | 2021-07-19 | 13 | yes | yes |
 | janet_simple | [github.com/sogaiu/tree-sitter-janet-simple](https://github.com/sogaiu/tree-sitter-janet-simple) | 2025-05-19 | 14 | yes | yes |
 | java | [github.com/tree-sitter/tree-sitter-java](https://github.com/tree-sitter/tree-sitter-java) | 2025-01-30 | 14 | yes | no |
+| java | [github.com/grammar-orchard/tree-sitter-java-orchard](https://github.com/grammar-orchard/tree-sitter-java-orchard) | 2026-10-29 | 14 | yes | no |
 | javadoc | [github.com/rmuir/tree-sitter-javadoc](https://github.com/rmuir/tree-sitter-javadoc) | 2025-07-22 | 15 | yes | yes |
 | javascript | [github.com/tree-sitter/tree-sitter-javascript](https://github.com/tree-sitter/tree-sitter-javascript) | 2025-01-30 | 14 | yes | yes |
 | jinja2 | [github.com/dbt-labs/tree-sitter-jinja2](https://github.com/dbt-labs/tree-sitter-jinja2) | 2025-02-12 | 14 | yes | no |
@@ -233,6 +239,7 @@ Column names and values are:
 | jsdoc | [github.com/tree-sitter/tree-sitter-jsdoc](https://github.com/tree-sitter/tree-sitter-jsdoc) | 2025-01-25 | 14 | yes | yes |
 | json | [github.com/tree-sitter/tree-sitter-json](https://github.com/tree-sitter/tree-sitter-json) | 2025-01-30 | 14 | yes | no |
 | json5 | [github.com/Joakker/tree-sitter-json5](https://github.com/Joakker/tree-sitter-json5) | 2024-04-30 | 14 | yes | no |
+| json5 | [github.com/grammar-orchard/tree-sitter-json5-orchard](https://github.com/grammar-orchard/tree-sitter-json5-orchard) | 2026-10-29 | 14 | yes | no |
 | json_schema | [github.com/tree-sitter-grammars/tree-sitter-yaml](https://github.com/tree-sitter-grammars/tree-sitter-yaml) | 2025-05-28 | 14 | yes | no |
 | jsonc | [gitlab.com/WhyNotHugo/tree-sitter-jsonc](https://gitlab.com/WhyNotHugo/tree-sitter-jsonc) | 2021-03-07 | 13 | yes | no |
 | jsonnet | [github.com/sourcegraph/tree-sitter-jsonnet](https://github.com/sourcegraph/tree-sitter-jsonnet) | 2024-08-15 | 14 | yes | yes |
@@ -333,6 +340,7 @@ Column names and values are:
 | plantuml | [github.com/lyndsysimon/tree-sitter-plantuml](https://github.com/lyndsysimon/tree-sitter-plantuml) | 2021-12-09 | 13 | yes | no |
 | plantuml | [github.com/Decodetalkers/tree_sitter_plantuml](https://github.com/Decodetalkers/tree_sitter_plantuml) | 2023-09-01 | - | no | no |
 | po | [github.com/tree-sitter-grammars/tree-sitter-po](https://github.com/tree-sitter-grammars/tree-sitter-po) | 2024-04-20 | 14 | yes | no |
+| po | [github.com/grammar-orchard/tree-sitter-po-orchard](https://github.com/grammar-orchard/tree-sitter-po-orchard) | 2026-10-29 | 14 | yes | no |
 | pod | [github.com/tree-sitter-perl/tree-sitter-pod](https://github.com/tree-sitter-perl/tree-sitter-pod) | 2024-08-23 | - | no | yes |
 | poe_filter | [github.com/tree-sitter-grammars/tree-sitter-poe-filter](https://github.com/tree-sitter-grammars/tree-sitter-poe-filter) | 2025-06-29 | 14 | yes | no |
 | pony | [github.com/tree-sitter-grammars/tree-sitter-pony](https://github.com/tree-sitter-grammars/tree-sitter-pony) | 2024-04-20 | 14 | yes | yes |
@@ -356,6 +364,7 @@ Column names and values are:
 | purescript | [github.com/postsolar/tree-sitter-purescript](https://github.com/postsolar/tree-sitter-purescript) | 2025-06-17 | 15 | yes | yes |
 | pymanifest | [github.com/tree-sitter-grammars/tree-sitter-pymanifest](https://github.com/tree-sitter-grammars/tree-sitter-pymanifest) | 2025-07-19 | 14 | yes | no |
 | python | [github.com/tree-sitter/tree-sitter-python](https://github.com/tree-sitter/tree-sitter-python) | 2025-01-30 | 14 | yes | yes |
+| python | [github.com/grammar-orchard/tree-sitter-python-orchard](https://github.com/grammar-orchard/tree-sitter-python-orchard) | 2026-10-29 | 14 | yes | yes |
 | ql | [github.com/tree-sitter/tree-sitter-ql](https://github.com/tree-sitter/tree-sitter-ql) | 2024-11-10 | 14 | yes | no |
 | qmldir | [github.com/Decodetalkers/tree-sitter-qmldir](https://github.com/Decodetalkers/tree-sitter-qmldir) | 2023-03-01 | 14 | yes | no |
 | qmljs | [github.com/yuja/tree-sitter-qmljs](https://github.com/yuja/tree-sitter-qmljs) | 2025-04-01 | 14 | yes | yes |
@@ -389,6 +398,7 @@ Column names and values are:
 | ruby | [github.com/tree-sitter/tree-sitter-ruby](https://github.com/tree-sitter/tree-sitter-ruby) | 2025-01-30 | 14 | yes | yes |
 | runescript | [github.com/2004Scape/tree-sitter-runescript](https://github.com/2004Scape/tree-sitter-runescript) | 2024-11-06 | 14 | yes | yes |
 | rust | [github.com/tree-sitter/tree-sitter-rust](https://github.com/tree-sitter/tree-sitter-rust) | 2025-04-02 | 15 | yes | yes |
+| rust | [github.com/grammar-orchard/tree-sitter-rust-orchard](https://github.com/grammar-orchard/tree-sitter-rust-orchard) | 2026-10-29 | 14 | yes | yes |
 | sas | [github.com/ix-infrastructure/tree-sitter-sas](https://github.com/ix-infrastructure/tree-sitter-sas) | 2026-05-22 | 14 | yes | yes |
 | satysfi | [github.com/monaqa/tree-sitter-satysfi](https://github.com/monaqa/tree-sitter-satysfi) | 2023-04-09 | 14 | yes | yes |
 | scala | [github.com/tree-sitter/tree-sitter-scala](https://github.com/tree-sitter/tree-sitter-scala) | 2025-06-08 | 14 | yes | yes |

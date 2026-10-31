@@ -257,6 +257,7 @@ Column names and values are:
 | liquid | [github.com/Shopify/tree-sitter-liquid](https://github.com/Shopify/tree-sitter-liquid) | 2023-11-20 | 14 | yes | no |
 | liquid | [github.com/hankthetank27/tree-sitter-liquid](https://github.com/hankthetank27/tree-sitter-liquid) | 2025-05-23 | 14 | yes | yes |
 | liquidsoap | [github.com/savonet/tree-sitter-liquidsoap](https://github.com/savonet/tree-sitter-liquidsoap) | 2025-07-12 | 15 | yes | yes |
+| lispex | [github.com/studiohaze/tree-sitter-lispex](https://github.com/studiohaze/tree-sitter-lispex) | 2026-10-29 | 15 | yes | yes |
 | llvm | [github.com/benwilliamgraham/tree-sitter-llvm](https://github.com/benwilliamgraham/tree-sitter-llvm) | 2025-07-20 | 15 | yes | no |
 | llvm_mir | [github.com/Flakebi/tree-sitter-llvm-mir](https://github.com/Flakebi/tree-sitter-llvm-mir) | 2024-10-04 | 14 | yes | no |
 | lua | [github.com/Azganoth/tree-sitter-lua](https://github.com/Azganoth/tree-sitter-lua) | 2022-08-14 | 13 | yes | yes |
@@ -461,6 +462,7 @@ Column names and values are:
 | todotxt | [github.com/arnarg/tree-sitter-todotxt](https://github.com/arnarg/tree-sitter-todotxt) | 2024-01-15 | 13 | yes | no |
 | toml | [github.com/ikatyang/tree-sitter-toml](https://github.com/ikatyang/tree-sitter-toml) | 2021-05-11 | 13 | yes | yes |
 | toml | [github.com/tree-sitter-grammars/tree-sitter-toml](https://github.com/tree-sitter-grammars/tree-sitter-toml) | 2024-12-02 | 14 | yes | yes |
+|topaz | [github.com/studiohaze/tree-sitter-topaz](https://github.com/studiohaze/tree-sitter-topaz) | 2026-10-29 | 15 | yes | yes |
 | tptp | [github.com/jcschuster/lang-tptp](https://github.com/jcschuster/lang-tptp) | 2026-10-20 | 15 | yes | no |
 | tsq | [github.com/the-mikedavis/tree-sitter-tsq](https://github.com/the-mikedavis/tree-sitter-tsq) | 2022-07-03 | 13 | yes | no |
 | tsq | [github.com/tree-sitter/tree-sitter-tsq](https://github.com/tree-sitter/tree-sitter-tsq) | 2024-02-24 | 13 | yes | no |

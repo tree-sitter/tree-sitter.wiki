@@ -79,13 +79,14 @@ Column names and values are:
 | clean | [github.com/ishaq2321/tree-sitter-clean](https://github.com/ishaq2321/tree-sitter-clean) | 2026-07-06 | 15 | yes | yes |
 | clojure | [github.com/sogaiu/tree-sitter-clojure](https://github.com/sogaiu/tree-sitter-clojure) | 2025-06-27 | 14 | yes | no |
 | clojure | [github.com/grammar-orchard/tree-sitter-clojure-orchard](https://github.com/grammar-orchard/tree-sitter-clojure-orchard) | 2026-10-29 | 14 | yes | no |
-| cl_format | [codeberg.org/zshaftel/tree-sitter-cl-format](https://codeberg.org/zshaftel/tree-sitter-cl-format) | 2026-11-1 | 15 | yes | yes |
+| cl_format | [codeberg.org/zshaftel/tree-sitter-cl-format](https://codeberg.org/zshaftel/tree-sitter-cl-format) | 2026-11-01 | 15 | yes | yes |
 | cmake | [github.com/uyha/tree-sitter-cmake](https://github.com/uyha/tree-sitter-cmake) | 2025-05-23 | 14 | yes | yes |
 | cobol | [github.com/Neppord/tree-sitter-cobol](https://github.com/Neppord/tree-sitter-cobol) | 2020-07-06 | - | no | no |
 | cobol | [github.com/yutaro-sakamoto/tree-sitter-cobol](https://github.com/yutaro-sakamoto/tree-sitter-cobol) | 2024-12-17 | 14 | yes | yes |
 | comment | [github.com/stsewd/tree-sitter-comment](https://github.com/stsewd/tree-sitter-comment) | 2025-05-03 | 15 | yes | yes |
 | commonlisp | [github.com/theHamsta/tree-sitter-commonlisp](https://github.com/theHamsta/tree-sitter-commonlisp) | 2025-03-16 | 14 | yes | no |
 | common_lisp | [codeberg.org/zshaftel/tree-sitter-cl-syntax](https://codeberg.org/zshaftel/tree-sitter-cl-syntax) | 2026-10-31 | 15 | yes | yes |
+| confetti | [github.com/unclechu/tree-sitter-confetti](https://github.com/unclechu/tree-sitter-confetti) | 2026-11-07 | 14 | yes | yes |
 | containerfile | [github.com/wharflab/tree-sitter-containerfile](https://github.com/wharflab/tree-sitter-containerfile) | 2026-04-28 | 14 | yes | yes |
 | context | [github.com/pmazaitis/tree-sitter-context_en](https://github.com/pmazaitis/tree-sitter-context_en) | 2024-08-13 | 14 | yes | yes |
 | cooklang | [github.com/addcninblue/tree-sitter-cooklang](https://github.com/addcninblue/tree-sitter-cooklang) | 2024-05-03 | 14 | yes | yes |

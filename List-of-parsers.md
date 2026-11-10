@@ -537,6 +537,7 @@ Column names and values are:
 | xml | [github.com/panicinc/tree-sitter-xml](https://github.com/panicinc/tree-sitter-xml) | 2025-04-22 | 14 | yes | yes |
 | xml | [github.com/tree-sitter-grammars/tree-sitter-xml](https://github.com/tree-sitter-grammars/tree-sitter-xml) | 2025-06-03 | 14 | yes | yes |
 | xml_django | [github.com/kraken-tech/tree-sitter-xml-django](https://github.com/kraken-tech/tree-sitter-xml-django) | 2026-09-14 | 15 | yes | yes |
+| xo | [github.com/xo-lang/tree-sitter-xo](https://github.com/xo-lang/tree-sitter-xo) | 2026-11-09 | 15 | yes | yes |
 | xquery | [github.com/grantmacken/tree-sitter-xquery](https://github.com/grantmacken/tree-sitter-xquery) | 2023-06-06 | 14 | yes | no |
 | xresources | [github.com/ValdezFOmar/tree-sitter-xresources](https://github.com/ValdezFOmar/tree-sitter-xresources) | 2025-07-13 | 15 | yes | no |
 | yaml | [github.com/tree-sitter-grammars/tree-sitter-yaml](https://github.com/tree-sitter-grammars/tree-sitter-yaml) | 2025-05-28 | 14 | yes | yes |

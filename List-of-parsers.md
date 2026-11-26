@@ -342,6 +342,7 @@ Column names and values are:
 | pkl | [github.com/apple/tree-sitter-pkl](https://github.com/apple/tree-sitter-pkl) | 2025-05-05 | 15 | yes | yes |
 | plantuml | [github.com/lyndsysimon/tree-sitter-plantuml](https://github.com/lyndsysimon/tree-sitter-plantuml) | 2021-12-09 | 13 | yes | no |
 | plantuml | [github.com/Decodetalkers/tree_sitter_plantuml](https://github.com/Decodetalkers/tree_sitter_plantuml) | 2023-09-01 | - | no | no |
+| plum | [github.com/plumlang/tree-sitter-plum](https://github.com/plumlang/tree-sitter-plum) | 2026-11-24 | 15 | yes | yes |
 | po | [github.com/tree-sitter-grammars/tree-sitter-po](https://github.com/tree-sitter-grammars/tree-sitter-po) | 2024-04-20 | 14 | yes | no |
 | po | [github.com/grammar-orchard/tree-sitter-po-orchard](https://github.com/grammar-orchard/tree-sitter-po-orchard) | 2026-10-29 | 14 | yes | no |
 | pod | [github.com/tree-sitter-perl/tree-sitter-pod](https://github.com/tree-sitter-perl/tree-sitter-pod) | 2024-08-23 | - | no | yes |

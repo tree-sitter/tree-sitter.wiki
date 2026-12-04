@@ -299,6 +299,7 @@ Column names and values are:
 | modelica | [github.com/modelicahub/tree-sitter-modelica](https://github.com/modelicahub/tree-sitter-modelica) | 2024-09-10 | 14 | yes | no |
 | monkey | [github.com/jamestrew/tree-sitter-monkey](https://github.com/jamestrew/tree-sitter-monkey) | 2022-11-17 | 14 | yes | no |
 | move | [github.com/tree-sitter-grammars/tree-sitter-move](https://github.com/tree-sitter-grammars/tree-sitter-move) | 2023-02-11 | 14 | yes | no |
+| msl | [github.com/Jack-Adam-Mwanzo/tree-sitter-metal](https://github.com/Jack-Adam-Mwanzo/tree-sitter-metal) | 2026-12-03 | 14 | yes | no |
 | muttrc | [github.com/neomutt/tree-sitter-muttrc](https://github.com/neomutt/tree-sitter-muttrc) | 2024-08-04 | 14 | yes | no |
 | nasm | [github.com/naclsn/tree-sitter-nasm](https://github.com/naclsn/tree-sitter-nasm) | 2024-11-23 | 14 | yes | no |
 | nginx | [github.com/opa-oz/tree-sitter-nginx](https://github.com/opa-oz/tree-sitter-nginx) | 2025-01-25 | 14 | yes | yes |

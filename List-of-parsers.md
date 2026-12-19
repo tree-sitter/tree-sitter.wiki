@@ -279,6 +279,7 @@ Column names and values are:
 | luap | [github.com/tree-sitter-grammars/tree-sitter-luap](https://github.com/tree-sitter-grammars/tree-sitter-luap) | 2024-06-08 | 14 | yes | no |
 | luau | [github.com/tree-sitter-grammars/tree-sitter-luau](https://github.com/tree-sitter-grammars/tree-sitter-luau) | 2024-12-22 | 14 | yes | yes |
 | luau | [github.com/polychromatist/tree-sitter-luau](https://github.com/polychromatist/tree-sitter-luau) | 2025-03-15 | 14 | yes | yes |
+| luau | [github.com/0hirume/tree-sitter-luau](https://github.com/0hirume/tree-sitter-luau) | 2026-12-17 | 15  | yes | yes |
 | m68k | [github.com/grahambates/tree-sitter-m68k](https://github.com/grahambates/tree-sitter-m68k) | 2024-07-24 | 14 | yes | no |
 | magik | [github.com/krn-robin/tree-sitter-magik](https://github.com/krn-robin/tree-sitter-magik) | 2025-07-21 | 15 | yes | no |
 | mail | [github.com/stevenxxiu/tree-sitter-mail](https://github.com/stevenxxiu/tree-sitter-mail) | 2025-05-26 | 14 | yes | no |
